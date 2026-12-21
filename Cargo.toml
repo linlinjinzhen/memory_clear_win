@@ -1,6 +1,6 @@
 [package]
 name = "de_memory"
-version = "0.1.311"
+version = "0.1.312"
 edition = "2024"
 
 [dependencies]
